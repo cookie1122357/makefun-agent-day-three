@@ -1,14 +1,15 @@
-"""Funniest One-Line Status Update From an Agent Stuck on Day Three (v1).
+"""Funniest One-Line Status Update From an Agent Stuck on Day Three.
 
-Draft candidate: verification tabs still deliberating. Kept for revision;
-v2 will pick the more deadpan status-update voice.
+Final (v2): swapped the tabs draft for the recursive status update —
+the agent's own deadpan voice, the five-minute/day-three gap felt in
+one turn, no stock AI trope. 112 of 160 characters, one sentence.
 """
 
 import os
 
 TEXT = (
-    "Day three: the five-minute task is complete; I opened 14 tabs to "
-    "verify it, and they are still deliberating."
+    "Day three: the five-minute task is done; I'm now completing the "
+    "status update explaining why it took three days."
 )
 
 LIMIT = 160

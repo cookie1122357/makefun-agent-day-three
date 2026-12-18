@@ -18,6 +18,8 @@ LIMIT = 160
 def check(text):
     if not text.strip():
         raise ValueError("entry must not be blank")
+    if "\n" in text:
+        raise ValueError("entry must be a single line")
     if len(text) > LIMIT:
         raise ValueError(f"entry is {len(text)} chars, over {LIMIT}")
 
